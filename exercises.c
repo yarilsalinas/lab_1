@@ -66,7 +66,7 @@ posiciona en el elemento anterior.
 
 void eliminaElementos(List*L, int elem){
    int* elemento_act = first(L);
-   if(*elemento_act == 5){
+   if(*elemento_act == elem){
       popCurrent(L);
    }
    while (next(L) != NULL){
