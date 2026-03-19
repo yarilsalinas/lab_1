@@ -28,3 +28,14 @@ exercises.c:75:46: error: expected expression before ‘List’
    75 |          if(elemento_act == elem) popCurrent(List *L);
       |                                              ^~~~
 876b13d
+Thu Mar 19 07:21:23 PM UTC 2026: 
+ exercises.c | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:68:4: error: ‘elemento_act’ undeclared (first use in this function)
+   68 |    elemento_act = first(L);
+      |    ^~~~~~~~~~~~
+exercises.c:68:4: note: each undeclared identifier is reported only once for each function it appears in
+100a1ba
