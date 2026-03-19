@@ -39,3 +39,29 @@ exercises.c:68:4: error: ‘elemento_act’ undeclared (first use in this functi
       |    ^~~~~~~~~~~~
 exercises.c:68:4: note: each undeclared identifier is reported only once for each function it appears in
 100a1ba
+Thu Mar 19 07:23:00 PM UTC 2026: 
+ exercises.c | 13 +++++++------
+ 1 file changed, 7 insertions(+), 6 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:68:4: error: ‘elemento_act’ undeclared (first use in this function)
+   68 |    elemento_act = first(List *L);
+      |    ^~~~~~~~~~~~
+exercises.c:68:4: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:68:25: error: expected expression before ‘List’
+   68 |    elemento_act = first(List *L);
+      |                         ^~~~
+exercises.c:70:18: error: expected expression before ‘List’
+   70 |       popCurrent(List *L);
+      |                  ^~~~
+exercises.c:72:16: error: expected expression before ‘List’
+   72 |    while (next(List *L) != NULL){
+      |                ^~~~
+exercises.c:73:30: error: expected expression before ‘List’
+   73 |          elemento_act = next(List *L);
+      |                              ^~~~
+exercises.c:75:24: error: expected expression before ‘List’
+   75 |             popCurrent(List *L);
+      |                        ^~~~
+cfd3c7b
