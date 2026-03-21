@@ -1111,3 +1111,24 @@ exercises.c:123:18: error: cast to pointer from integer of different size [-Werr
       |                  ^
 cc1: all warnings being treated as errors
 d70b335
+Sat Mar 21 08:07:31 PM UTC 2026: 
+ exercises.c | 10 ++++++++--
+ 1 file changed, 8 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:126:18: error: ‘p’ undeclared (first use in this function)
+  126 |          if (top(p) == NULL) return 0;
+      |                  ^
+exercises.c:126:18: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:129:55: error: suggest parentheses around ‘&&’ within ‘||’ [-Werror=parentheses]
+  129 |          if ((c == ')' && abierto != '(') || c == ']' && abierto != '[' ||c == '}' && abierto != '{') return 0;
+      |                                              ~~~~~~~~~^~~~~~~~~~~~~~~~~
+exercises.c:129:84: error: suggest parentheses around ‘&&’ within ‘||’ [-Werror=parentheses]
+  129 |          if ((c == ')' && abierto != '(') || c == ']' && abierto != '[' ||c == '}' && abierto != '{') return 0;
+      |                                                                           ~~~~~~~~~^~~~~~~~~~~~~~~~~
+exercises.c:133:1: error: control reaches end of non-void function [-Werror=return-type]
+  133 | }
+      | ^
+cc1: all warnings being treated as errors
+da522b6

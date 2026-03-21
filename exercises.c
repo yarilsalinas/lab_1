@@ -120,9 +120,15 @@ int parentesisBalanceados(char *cadena) {
       char c = cadena[i];
       
       if(c == '(' || c == '[' || c == '{'){
-         push(P, (void*)c);
+         push(P, (void*)(long)c);
+      }
+      else if( c == ')' || c == ']' || c == '}'){
+         if (top(p) == NULL) return 0;
+         char abierto = (char)(long)pop(P);
+
+         if ((c == ')' && abierto != '(') || c == ']' && abierto != '[' ||c == '}' && abierto != '{') return 0;
       }
    }
-   return 0;
+   return (top(p) == NULL) ? 1 : 0;;
 }
 
