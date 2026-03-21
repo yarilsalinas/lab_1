@@ -43,7 +43,7 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
-   for(int *i = 1; *i <= 10; i++){
+   for(int i = 1; i <= 10; i++){
       push(L,i);
    }
    return L;
@@ -112,6 +112,14 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
+   int contador1 = 0;
+   int contador2 = 0;
+   for(int i=0; cadena[i] != '\0'; i++){
+      if(cadena[i] == "(") contador1++;
+      if(cadena[i] == ")") contador2++;
+   }
+
+   if(contador1 == contador2) return 1;
    return 0;
 }
 

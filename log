@@ -450,3 +450,29 @@ exercises.c:46:17: error: initialization of ‘int *’ from ‘int’ makes poi
    46 |    for(int *i = 1; *i <= 10; i++){
       |                 ^
 f516d1d
+Sat Mar 21 05:09:16 PM UTC 2026: 
+ exercises.c | 10 +++++++++-
+ 1 file changed, 9 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:47:14: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+   47 |       push(L,i);
+      |              ^
+      |              |
+      |              int
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:118:20: error: comparison between pointer and integer [-Werror]
+  118 |       if(cadena[i] == "(") contador1++;
+      |                    ^~
+exercises.c:118:20: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:119:20: error: comparison between pointer and integer [-Werror]
+  119 |       if(cadena[i] == ")") contador2++;
+      |                    ^~
+exercises.c:119:20: error: comparison with string literal results in unspecified behavior [-Werror=address]
+cc1: all warnings being treated as errors
+d1d9966
