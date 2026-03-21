@@ -89,7 +89,7 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
-   Stack*aux = create_Stack();
+   Stack*aux = createStack();
    while(top(P1) != NULL){
       push(aux, pop(P1));
    }
