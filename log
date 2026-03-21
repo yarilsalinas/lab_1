@@ -402,3 +402,13 @@ stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
    11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
       |                         ~~~~~~^~~~
 571f77d
+Sat Mar 21 04:50:47 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:47:14: error: invalid type argument of unary ‘*’ (have ‘int’)
+   47 |       push(L,*i);
+      |              ^~
+31a9ac1
