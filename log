@@ -1100,3 +1100,14 @@ exercises.c:121:18: error: cast to pointer from integer of different size [-Werr
       |                  ^
 cc1: all warnings being treated as errors
 17d6a2a
+Sat Mar 21 08:01:53 PM UTC 2026: 
+ exercises.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:123:18: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  123 |          push(P, (void*)c);
+      |                  ^
+cc1: all warnings being treated as errors
+d70b335
