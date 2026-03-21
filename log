@@ -1074,3 +1074,14 @@ stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
    11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
       |                         ~~~~~~^~~~
 0f2187a
+Sat Mar 21 07:59:33 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:121:18: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  121 |          push(P, (void*)cadena[i]);
+      |                  ^
+cc1: all warnings being treated as errors
+f7f882c
