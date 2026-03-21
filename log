@@ -524,3 +524,17 @@ exercises.c:120:1: error: control reaches end of non-void function [-Werror=retu
       | ^
 cc1: all warnings being treated as errors
 2d18f75
+Sat Mar 21 05:28:39 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:114:10: error: suggest parentheses around assignment used as truth value [-Werror=parentheses]
+  114 |       if(cadena[i] = '(') contador++;
+      |          ^~~~~~
+exercises.c:115:10: error: suggest parentheses around assignment used as truth value [-Werror=parentheses]
+  115 |       if(cadena[i] = ')') contador--;
+      |          ^~~~~~
+cc1: all warnings being treated as errors
+16a8461
