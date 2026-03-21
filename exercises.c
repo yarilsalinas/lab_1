@@ -43,6 +43,7 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
+   
    return L;
 }
 
@@ -88,6 +89,10 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
+   Stack*aux = create_Stack();
+   while(top(P1) != NULL){
+      push(aux, current(P1));
+   }
 }
 
 /*

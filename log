@@ -313,3 +313,28 @@ Sat Mar 21 04:14:02 PM UTC 2026:
  tests:  2|3
 total_score: 30/70
 770797d
+Sat Mar 21 04:35:03 PM UTC 2026: 
+ exercises.c | 4 ++++
+ 1 file changed, 4 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:92:16: error: implicit declaration of function ‘create_Stack’; did you mean ‘create_stack’? [-Wimplicit-function-declaration]
+   92 |    Stack*aux = create_Stack();
+      |                ^~~~~~~~~~~~
+      |                create_stack
+exercises.c:92:16: error: initialization of ‘Stack *’ {aka ‘List *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+exercises.c:94:17: error: implicit declaration of function ‘current’; did you mean ‘popCurrent’? [-Wimplicit-function-declaration]
+   94 |       push(aux, current(P1));
+      |                 ^~~~~~~
+      |                 popCurrent
+exercises.c:94:17: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+   94 |       push(aux, current(P1));
+      |                 ^~~~~~~~~~~
+      |                 |
+      |                 int
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+7f1b174
