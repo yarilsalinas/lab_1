@@ -1004,3 +1004,9 @@ arraylist.c:37:6: error: ‘pushFront’ defined but not used [-Werror=unused-fu
       |      ^~~~~~~~~
 cc1: all warnings being treated as errors
 c167021
+Sat Mar 21 05:41:32 PM UTC 2026: 
+ exercises.c | 4 ----
+ 1 file changed, 4 deletions(-)
+ tests:  6|2
+total_score: 50/70
+6acc2df
