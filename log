@@ -476,3 +476,28 @@ exercises.c:119:20: error: comparison between pointer and integer [-Werror]
 exercises.c:119:20: error: comparison with string literal results in unspecified behavior [-Werror=address]
 cc1: all warnings being treated as errors
 d1d9966
+Sat Mar 21 05:10:40 PM UTC 2026: 
+ exercises.c | 5 +----
+ 1 file changed, 1 insertion(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:46:11: error: ‘L’ undeclared (first use in this function)
+   46 |    return L;
+      |           ^
+exercises.c:46:11: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:115:20: error: comparison between pointer and integer [-Werror]
+  115 |       if(cadena[i] == "(") contador1++;
+      |                    ^~
+exercises.c:115:20: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:116:20: error: comparison between pointer and integer [-Werror]
+  116 |       if(cadena[i] == ")") contador2++;
+      |                    ^~
+exercises.c:116:20: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c: In function ‘crea_lista’:
+exercises.c:47:1: error: control reaches end of non-void function [-Werror=return-type]
+   47 | }
+      | ^
+cc1: all warnings being treated as errors
+005e611
