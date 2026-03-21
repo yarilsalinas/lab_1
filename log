@@ -1085,3 +1085,18 @@ exercises.c:121:18: error: cast to pointer from integer of different size [-Werr
       |                  ^
 cc1: all warnings being treated as errors
 f7f882c
+Sat Mar 21 08:00:48 PM UTC 2026: 
+ exercises.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:118:20: error: ‘i’ undeclared (first use in this function)
+  118 |    char c = cadena[i];
+      |                    ^
+exercises.c:118:20: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:121:18: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+  121 |          push(P, (void*)c);
+      |                  ^
+cc1: all warnings being treated as errors
+17d6a2a
